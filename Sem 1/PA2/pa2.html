@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Experiment - Flexbox Student Profile Card</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        background: #f9f9f9;
+      }
+      .container {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+      .card {
+        background: #fff;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        width: 220px;
+        text-align: center;
+        padding: 16px;
+      }
+      .avatar {
+        width: 70px;
+        height: 70px;
+        background: #007bff;
+        color: #fff;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 20px;
+        margin: 0 auto 12px;
+      }
+      .name {
+        font-weight: bold;
+        font-size: 18px;
+      }
+      .detail {
+        font-size: 14px;
+        color: #555;
+        margin: 2px 0;
+      }
+      .card button {
+        background: #007bff;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        padding: clamp(6px, 1.5vw, 10px) clamp(12px, 3vw, 18px);
+        font-size: clamp(12px, 1.8vw, 14px);
+        margin-top: 8px;
+        cursor: pointer;
+        width: 100%;
+        max-width: 160px;
+      }
+
+      .card button:hover {
+        background: #0056b3;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>STUDENT SPOTLIGHT</h2>
+    <h4>Responsive profile cards. Desktop/tablet/mobile layout preview</h4>
+    <div class="container">
+      <div class="card">
+        <div class="avatar">HD</div>
+        <div class="name">Himanshu Dubey</div>
+        <div class="detail">B.Tech - AIML</div>
+        <div class="detail">Roll No: 21AI1007</div>
+        <div class="detail"><button>View Profile</button></div>
+        <div class="detail">Student~About</div>
+      </div>
+      <div class="card">
+        <div class="avatar">RN</div>
+        <div class="name">Rita Naya</div>
+        <div class="detail">B.Tech - IT</div>
+        <div class="detail">Roll No: 21IT1075</div>
+        <div class="detail"><button>View Profile</button></div>
+        <div class="detail">Student~About</div>
+      </div>
+      <div class="card">
+        <div class="avatar">GK</div>
+        <div class="name">Gora Kumar</div>
+        <div class="detail">B.Tech - ECE</div>
+        <div class="detail">Roll No: 21EC1009</div>
+        <div class="detail"><button>View Profile</button></div>
+        <div class="detail">Student~About</div>
+      </div>
+      <div class="card">
+        <div class="avatar">JK</div>
+        <div class="name">Jyoti Kumari</div>
+        <div class="detail">B.Tech - CSE</div>
+        <div class="detail">Roll No: 21CS1997</div>
+        <div class="detail"><button>View Profile</button></div>
+        <div class="detail">Student~About</div>
+      </div>
+    </div>
+  </body>
+</html>
+
+<!-- Name : Himanshu Dubey -->
+<!-- Admission Number : 2026B15310288 -->
